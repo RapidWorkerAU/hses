@@ -44,6 +44,14 @@ const organizationSchema = {
     contactType: "customer service",
   },
   sameAs: [],
+  // HSES Online is a separate product with its own site, which names this
+  // business as its parent.
+  subOrganization: {
+    "@type": "Organization",
+    "@id": "https://www.hses.app/#organization",
+    name: "HSES Online",
+    url: "https://www.hses.app",
+  },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Safety Consulting Services",
@@ -393,6 +401,9 @@ export default function HomePage() {
                 &copy; 2026 HSES Industry Partners, Perth, Western Australia
               </span>
               <div className={styles.footerLinks}>
+                <a className={styles.footerLink} href="https://www.hses.app">
+                  HSES Online
+                </a>
                 <a className={styles.footerLink} href="/privacy">
                   Privacy Policy
                 </a>

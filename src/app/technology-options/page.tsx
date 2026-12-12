@@ -25,7 +25,28 @@ const capabilityCards = [
   },
 ];
 
-const technologyOptions = [
+const technologyOptions: {
+  status: string;
+  logo: string;
+  logoAlt: string;
+  logoClassName: string;
+  title: string;
+  body: string;
+  note?: string;
+  href?: string;
+  linkText?: string;
+}[] = [
+  {
+    status: "Available",
+    logo: "/images/hses-online.png",
+    logoAlt: "HSES Online",
+    logoClassName: styles.optionLogoWide,
+    title: "HSES Online",
+    body: "Safety management software for exploration, mining and construction. Incidents, training, plant and journeys in one system.",
+    note: "HSES Online is built by HSES Industry Partners and sold separately at hses.app.",
+    href: "https://www.hses.app",
+    linkText: "Visit HSES Online",
+  },
   {
     status: "Available",
     logo: "/images/investigation-tool.png",
@@ -217,6 +238,12 @@ export default function TechnologyOptionsPage() {
                     <span>{option.status}</span>
                     <h4>{option.title}</h4>
                     <p>{option.body}</p>
+                    {option.note && <p>{option.note}</p>}
+                    {option.href && (
+                      <a className={styles.optionLink} href={option.href}>
+                        {option.linkText}
+                      </a>
+                    )}
                   </article>
                 ))}
               </div>
@@ -268,6 +295,7 @@ export default function TechnologyOptionsPage() {
         <div className={`${styles.sectionShell} ${styles.footerInner}`}>
           <span>&copy; 2026 HSES Industry Partners, Perth, Western Australia</span>
           <div className={styles.footerLinks}>
+            <a href="https://www.hses.app">HSES Online</a>
             <Link href="/privacy">Privacy Policy</Link>
             <Link href="/disclaimer">Website Disclaimer</Link>
           </div>

@@ -243,6 +243,7 @@ export default function DocumentDevelopmentPage() {
         <div className={`${styles.sectionShell} ${styles.footerInner}`}>
           <span>&copy; 2026 HSES Industry Partners, Perth, Western Australia</span>
           <div className={styles.footerLinks}>
+            <a href="https://www.hses.app">HSES Online</a>
             <Link href="/privacy">Privacy Policy</Link>
             <Link href="/disclaimer">Website Disclaimer</Link>
           </div>

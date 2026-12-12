@@ -214,6 +214,9 @@ export default function PrivacyPage() {
         <div className="footer-inner">
           <span className="footer-copy">&copy; 2026 HSES Industry Partners, Perth, Western Australia</span>
           <div className="footer-links">
+            <a className="footer-link" href="https://www.hses.app">
+              HSES Online
+            </a>
             <a className="footer-link" href="/privacy">
               Privacy Policy
             </a>
